@@ -81,7 +81,7 @@
     if (state === 'game-over') resetGame();
     state = 'running';
     pauseButton.disabled = false;
-    setStatus('Playing ??use the arrow keys, WASD, or touch controls.');
+    setStatus('Playing - use the arrow keys, WASD, or touch controls.');
     stopTimer();
     timer = window.setInterval(tick, speed);
   }
@@ -90,7 +90,7 @@
     if (state === 'running') {
       state = 'paused'; stopTimer(); pauseButton.textContent = 'Resume'; setStatus('Paused.');
     } else if (state === 'paused') {
-      state = 'running'; pauseButton.textContent = 'Pause'; setStatus('Playing ??stay sharp.');
+      state = 'running'; pauseButton.textContent = 'Pause'; setStatus('Playing - stay sharp.');
       stopTimer(); timer = window.setInterval(tick, speed);
     }
   }

@@ -7,32 +7,113 @@
     <title>ybj ??SW engineer</title>
     <link rel="stylesheet" href="styles.css">
     <script src="script.js" defer></script>
+    <script src="game.js" defer></script>
   </head>
   <body>
     <header class="site-header">
-      <a class="brand" href="#top" aria-label="ybj home">ybj</a>
-      <nav aria-label="Primary navigation">
+      <a class="brand" href="#home" aria-label="ybj home">ybj</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="sr-only">Toggle navigation</span>
+        <span aria-hidden="true">??/span>
+      </button>
+      <nav id="site-nav" aria-label="Primary navigation">
+        <a href="#home">Home</a>
         <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#research">Research</a>
+        <a href="#contact">Contact</a>
         <a href="#games">Games</a>
       </nav>
     </header>
 
-    <main id="top">
-      <section class="hero" id="about" aria-labelledby="intro-title">
-        <p class="eyebrow">engineer</p>
-        <h1 id="intro-title">SW engineer</h1>
-        <p class="intro-note">Professional profile details are private.</p>
+    <main>
+      <section class="hero section-shell" id="home" aria-labelledby="home-title">
+        <p class="eyebrow">engineer / builder</p>
+        <h1 id="home-title">Software with clarity, care, and momentum.</h1>
+        <p class="hero-copy">ybj is an engineer focused on thoughtful software experiences.</p>
+        <a class="button button-primary" href="#games">Play the game <span aria-hidden="true">??/span></a>
       </section>
 
-      <section class="games-section" id="games" aria-labelledby="games-title">
-        <p class="eyebrow">playground</p>
-        <h2 id="games-title">Games</h2>
-        <p>The snake game will be added in a later development loop.</p>
+      <section class="content-grid section-shell" id="about" aria-labelledby="about-title">
+        <div>
+          <p class="eyebrow">01 / about</p>
+          <h2 id="about-title">SW engineer</h2>
+        </div>
+        <p class="large-copy">A professional profile is intentionally kept private. This space is ready for a future public introduction.</p>
+      </section>
+
+      <section class="cards-section section-shell" id="projects" aria-labelledby="projects-title">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">02 / selected work</p>
+            <h2 id="projects-title">Projects</h2>
+          </div>
+          <p>Project details are private.</p>
+        </div>
+        <article class="info-card">
+          <span class="card-index">??/span>
+          <h3>Work in progress</h3>
+          <p>Public project information will be added when available.</p>
+        </article>
+      </section>
+
+      <section class="split-sections section-shell" aria-label="Experience and research">
+        <article id="experience">
+          <p class="eyebrow">03 / experience</p>
+          <h2>Experience</h2>
+          <p>Experience details are private.</p>
+        </article>
+        <article id="research">
+          <p class="eyebrow">04 / research</p>
+          <h2>Research</h2>
+          <p>Research details are private.</p>
+        </article>
+      </section>
+
+      <section class="contact-section section-shell" id="contact" aria-labelledby="contact-title">
+        <p class="eyebrow">05 / contact</p>
+        <h2 id="contact-title">Let?셲 build something useful.</h2>
+        <p>Contact details are private.</p>
+      </section>
+
+      <section class="games-section section-shell" id="games" aria-labelledby="games-title">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">06 / playground</p>
+            <h2 id="games-title">Snake</h2>
+          </div>
+          <div class="game-stats" aria-live="polite">
+            <span>Score <strong id="score">0</strong></span>
+            <span>Best <strong id="high-score">0</strong></span>
+          </div>
+        </div>
+        <div class="game-layout">
+          <div class="game-board-wrap">
+            <canvas id="game-board" width="400" height="400" aria-label="Snake game board"></canvas>
+            <p id="game-status" class="game-status" role="status">Press Start to play.</p>
+          </div>
+          <div class="game-controls">
+            <div class="game-actions">
+              <button class="button button-primary" id="start-game" type="button">Start</button>
+              <button class="button button-secondary" id="pause-game" type="button" disabled>Pause</button>
+              <button class="button button-secondary" id="restart-game" type="button">Restart</button>
+            </div>
+            <div class="direction-pad" aria-label="Touch direction controls">
+              <button type="button" data-direction="up" aria-label="Move up">??/button>
+              <button type="button" data-direction="left" aria-label="Move left">??/button>
+              <button type="button" data-direction="down" aria-label="Move down">??/button>
+              <button type="button" data-direction="right" aria-label="Move right">??/button>
+            </div>
+            <p class="game-help">Use arrow keys or WASD. On mobile, use the direction buttons.</p>
+          </div>
+        </div>
       </section>
     </main>
 
-    <footer class="site-footer">
+    <footer class="site-footer section-shell">
       <p>짤 <span id="current-year"></span> ybj</p>
+      <a href="#home">Back to top ??/a>
     </footer>
   </body>
 </html>
